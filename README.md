@@ -1,8 +1,8 @@
 # TIDEGLASS — saltmarsh survival on its own canvas engine: 3 tool tiers, 12 recipes, 9 buildables, 7-night hound & tide waves, day-night hunger loop
 
-[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![make.fun rank](https://make.fun/badge/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![make.fun reward](https://make.fun/badge/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/ncanranger/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/ncanranger/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 **TIDEGLASS** is an original 2D survival game that boots straight into gameplay — no title screen in the way. You are the Warden of a tidal saltmarsh, gathering driftwood and reeds by day, cooking at the campfire at dusk, and holding the palisade against the Mire Hounds when the tide rises at night. One named art direction runs through every screen: *teal saltmarsh + amber lantern light + glassy tide pools*.
 
